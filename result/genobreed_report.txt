@@ -1,0 +1,27 @@
+=== GenoBreed 分析报告 ===
+
+生成时间: 2025-10-29 16:06:23.594359 
+
+数据概览:
+- 个体数量: 4455 
+- SNP数量: 1000 
+- 分析天数: 301 
+- 天数范围: 5 - 305 
+
+SNP效应统计:
+      Min.    1st Qu.     Median       Mean    3rd Qu.       Max. 
+-2.406e-02 -3.418e-03 -1.299e-04  2.722e-07  3.381e-03  2.269e-02 
+
+GEBV统计（所有个体和天数）:
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+-0.795302 -0.138408 -0.003921  0.000000  0.133654  0.918648 
+
+文件输出:
+- SNP效应文件: SNP_effect_daily.txt
+- GEBV文件: GEBV_daily_wide.txt
+- SNP效应图: snp_effects.png
+- GEBV图: gebv_plot.png
+- 模型摘要: model1_summary.txt, model2_summary.txt
+- 日志文件: run_log.txt 
+
+分析完成状态: 成功

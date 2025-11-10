@@ -1,0 +1,15 @@
+Package: GenoBreed
+Type: Package
+Title: SNP Daily Effect and Genomic Estimated Breeding Value Analysis Pipeline
+Version: 1.0.0
+Authors@R: person("Hao", "Zhu", email = "dx120240187@stu.yzu.edu.cn", role = c("aut", "cre"))
+Description: A comprehensive pipeline for SNP daily effect estimation and genomic estimated breeding value (GEBV) calculation. 
+License: GPL-3
+Depends: R (>= 3.5.0)
+Imports: data.table, pracma, parallel, ggplot2, rmarkdown, stats
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+
+
